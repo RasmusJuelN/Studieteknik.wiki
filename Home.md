@@ -1,9 +1,9 @@
-# Studieteknik
+#Studieteknik
 
-### Målpind: 
+###Målpind: 
 [Se Målpind](https://github.com/RasmusJuelN/Studieteknik/wiki/M%C3%A5lpind)
 
-### Mark Down: 
+###Mark Down: 
 [Tutorial](https://www.markdowntutorial.com)
 
 * [Øvelse 1 Screenshot](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse1.PNG)
@@ -14,3 +14,4 @@
 * [Øvelse 6 Screenshot](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse6.PNG)
 * [Øvelse 7 Screenshot](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse7.PNG)
 
+###Burn Down Chart
