@@ -17,5 +17,5 @@
 ### Projects
 * [Burn Down Chart](https://github.com/RasmusJuelN/Studieteknik/projects/1)
 
-* [Planlægning af projekter]
+* [Planlægning af projekter](https://github.com/RasmusJuelN/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 
