@@ -6,11 +6,11 @@
 ### Mark Down: 
 [Tutorial](https://www.markdowntutorial.com)
 
-* [Øvelse 1:]
-* [Øvelse 2:]
-* [Øvelse 3:]
-* [Øvelse 4:]
-* [Øvelse 5:]
-* [Øvelse 6:]
-* [Øvelse 7:]
+* [Øvelse 1:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse1.PNG)
+* [Øvelse 2:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse2.PNG)
+* [Øvelse 3:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse3.PNG)
+* [Øvelse 4:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse4.PNG)
+* [Øvelse 5:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse5.PNG)
+* [Øvelse 6:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse6.PNG)
+* [Øvelse 7:](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse7.PNG)
 
