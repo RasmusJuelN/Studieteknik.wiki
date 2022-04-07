@@ -19,5 +19,6 @@
 * [Planlægning af projekter](https://github.com/RasmusJuelN/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 
 ### Design
+* [Use Case](https://github.com/RasmusJuelN/Studieteknik/blob/main/UseCase%20studieteknik.PNG)
 * [Wireframe](https://github.com/RasmusJuelN/Studieteknik/blob/main/Wireframe%20studieteknik.PNG)
 * [Mockup](https://github.com/RasmusJuelN/Studieteknik/blob/main/Mockup%20studieteknik.PNG)
