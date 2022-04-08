@@ -15,10 +15,10 @@
 * [Øvelse 7 Screenshot](https://github.com/RasmusJuelN/Studieteknik/blob/main/MarkDown%C3%98velse7.PNG)
 
 ### Projects
-* [Burn Down Chart](https://github.com/RasmusJuelN/Studieteknik/projects/1)
-* [Planlægning af projekter](https://github.com/RasmusJuelN/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
+[Burn Down Chart](https://github.com/RasmusJuelN/Studieteknik/projects/1)
+[Planlægning af projekter](https://github.com/RasmusJuelN/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 
 ### Design
-* [Use Case](https://github.com/RasmusJuelN/Studieteknik/blob/main/UseCase%20studieteknik.PNG)
-* [Wireframe](https://github.com/RasmusJuelN/Studieteknik/blob/main/Wireframe%20studieteknik.PNG)
-* [Mockup](https://github.com/RasmusJuelN/Studieteknik/blob/main/Mockup%20studieteknik.PNG)
+[Use Case](https://github.com/RasmusJuelN/Studieteknik/blob/main/UseCase%20studieteknik.PNG)
+[Wireframe](https://github.com/RasmusJuelN/Studieteknik/blob/main/Wireframe%20studieteknik.PNG)
+[Mockup](https://github.com/RasmusJuelN/Studieteknik/blob/main/Mockup%20studieteknik.PNG)
